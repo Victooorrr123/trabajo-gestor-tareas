@@ -39,6 +39,10 @@ public class GestorTareas {
 
 
     // METODO 5
+	/**
+	*Elimina una tarea de la lista su indice.
+	*@param posicion Indice de la tarea que se desea eliminar.
+	*/
     public void eliminarTarea(int posicion) {
         if (posicion >= 0 && posicion < tareas.size()) {
             tareas.remove(posicion);
@@ -50,6 +54,10 @@ public class GestorTareas {
 
 
     // METODO 6
+	/**
+	*Devuelve la cantidad total de tareas almacenadas.
+	*@return Numero entero con el total de elementos en la lista.
+	*/
     public int contarTareas() {
         return tareas.size();
     }
