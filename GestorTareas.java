@@ -2,6 +2,13 @@ import java.util.ArrayList;
 public class GestorTareas {
 
     private ArrayList<String> tareas = new ArrayList<>();
+  /**
+   * Añade una nueva tarea al final de la lista de tareas pendientes
+   * y muestra un mensaje de confirmación por consola.
+   * No realiza comprobaciones previas sobre el texto recibido.
+   *
+   * @param tarea Descripción o nombre de la tarea que se desea añadir.
+   */
     // METODO 1
     public void agregarTarea(String tarea) {
         tareas.add(tarea);
@@ -13,7 +20,11 @@ public class GestorTareas {
     public void vaciarTareas() {
         tareas.clear();
     }
-
+  /**
+   * Muestra por consola todas las tareas almacenadas junto con su índice.
+   * Comprueba si la lista está vacía; en ese caso, informa de que no hay
+   * tareas pendientes en lugar de recorrer la lista.
+   */
     // METODO 2 
     public void mostrarTareas() {
         if (tareas.isEmpty()) {
