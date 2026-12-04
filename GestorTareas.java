@@ -2,6 +2,7 @@ import java.util.ArrayList;
 public class GestorTareas {
 
     private ArrayList<String> tareas = new ArrayList<>();
+
     // METODO 1
     public void agregarTarea(String tarea) {
         tareas.add(tarea);
@@ -14,6 +15,7 @@ public class GestorTareas {
         tareas.clear();
     }
 
+
     // METODO 2 
     public void mostrarTareas() {
         if (tareas.isEmpty()) {
@@ -25,19 +27,28 @@ public class GestorTareas {
         }
     }
 
-
-    // METODO 3
+// METODO 3
+    /**
+     * Comprueba si una tarea específica existe dentro de la lista.
+     *
+     * @param tarea Nombre o descripción de la tarea que se desea buscar.
+     * @return true si la tarea se encuentra en la lista, false en caso contrario.
+     */
     public boolean buscarTarea(String tarea) {
         return tareas.contains(tarea);
-    }
+     }
 
-
-    // METODO 4 
+// METODO 4
+    /**
+     * Verifica si la lista de tareas está completamente vacía.
+     *
+     * @return true si no hay ninguna tarea almacenada, false si contiene al menos una.
+     */
     public boolean estaVacia() {
         return tareas.isEmpty();
     }
 
-
+ 
     // METODO 5
     public void eliminarTarea(int posicion) {
         if (posicion >= 0 && posicion < tareas.size()) {
